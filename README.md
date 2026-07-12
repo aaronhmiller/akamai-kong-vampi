@@ -1,5 +1,5 @@
 # akamai-kong-vampi
-An Akamai API Security demo using Kong and Vampi
+An Akamai API Security demo using Kong and Vampi with NEW AI Code Review from CodeRabbit
 
 ## Overview
 * On an EC2 box, setup Docker
