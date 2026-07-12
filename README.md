@@ -1,6 +1,6 @@
 ![CodeRabbit Pull Request Reviews](https://img.shields.io/coderabbit/prs/github/aaronhmiller/akamai-kong-vampi?utm_source=oss&utm_medium=github&utm_campaign=aaronhmiller%2Fakamai-kong-vampi&labelColor=171717&color=FF570A&link=https%3A%2F%2Fcoderabbit.ai&label=CodeRabbit+Reviews)
 # akamai-kong-vampi
-An Akamai API Security demo using Kong and Vampi with NEW AI Code Review from CodeRabbit
+An Akamai API Security demo using Kong and Vampi with shiny NEW AI Code Review from CodeRabbit
 
 ## Overview
 * On an EC2 box, setup Docker
